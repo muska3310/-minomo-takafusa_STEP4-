@@ -1,0 +1,65 @@
+/*ページ全体*/
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/*全体の表示範囲*/
+.container {
+    width: 350px;
+    margin: 0 auto;
+}
+
+/*タイトル*/
+h1 {
+    text-align: center;
+    font-size: 22px;
+    color: #333;
+}
+
+/*フォーム*/
+form {
+    background-color: #ffffff;
+    padding: 13px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/*入力項目*/
+.form-group {
+    margin-bottom: 18px;
+}
+
+/*項目名*/
+label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/*入力欄*/
+input {
+    width: 100%;
+    height: 22px;
+    box-sizing: border-box;
+    border-radius: 2px;
+}
+
+/*性別の選択欄*/
+select {
+    width: 100%;
+    height: 23px;
+    box-sizing: boder-box;
+    boder: 1px solid #ccc;
+}
+
+/*送信ボタン*/
+button {
+    background-color: #287bfa;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    boorder-radius: 2px;
+    cursor: pointer;
+}
