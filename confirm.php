@@ -84,6 +84,7 @@ $gender = htmlspecialchars($_POST["gender"] ?? "", ENT_QUOTES, "UTF-8");
 
         <div class="form-group">
             <p>電話番号：<?php echo $phone; ?></p>
+        </div>
 
         <div class="form-group">
             <p>メールアドレス：<?php echo $email; ?></p>
