@@ -41,8 +41,8 @@
            </div>
           
            <div class="form-group">
-               <label for="qestion">質問：</label>
-               <input type="text" id="qestion" name="qestion">
+               <label for="question">質問：</label>
+               <input type="text" id="question" name="question">
            </div>
 
            <div class="form-group">
