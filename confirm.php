@@ -10,6 +10,7 @@ $age = $_POST["age"] ?? "";
 $phone = $_POST["phone"] ?? "";
 $email = $_POST["email"] ?? "";
 $address = $_POST["address"] ?? "";
+$question = $_POST["question"] ?? "";
 
 //エラーメッセ－ジを入れる配列
 $errors = [];
@@ -63,7 +64,7 @@ $gender = htmlspecialchars($_POST["gender"] ?? "", ENT_QUOTES, "UTF-8");
 
 <head>
     <meta charset="UTF-8">
-    <title>入力内容の確認</title>
+    <title>入力内容確認</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -83,6 +84,7 @@ $gender = htmlspecialchars($_POST["gender"] ?? "", ENT_QUOTES, "UTF-8");
 
         <div class="form-group">
             <p>電話番号：<?php echo $phone; ?></p>
+        </div>
 
         <div class="form-group">
             <p>メールアドレス：<?php echo $email; ?></p>
